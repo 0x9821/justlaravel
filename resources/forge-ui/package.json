@@ -1,0 +1,12 @@
+{
+  "name": "forge-admin-ui",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./admin.css -o ../../public/forge-build/admin-ui.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

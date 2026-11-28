@@ -1,0 +1,1355 @@
+{
+  "name": "Recola ReactJs",
+  "sourceTemplate": {
+    "kind": "Next.js source",
+    "typescript": false,
+    "notes": [
+      "Recola ReactJs/src/pages/aboutus.jsx uses Navbar; review it in the compiled build.",
+      "Recola ReactJs/src/pages/aboutus.jsx contains interactive or computed values.",
+      "Recola ReactJs/src/pages/aboutus.jsx uses Link; review it in the compiled build.",
+      "Recola ReactJs/src/pages/aboutus.jsx contains unsupported elements.",
+      "Recola ReactJs/src/pages/aboutus.jsx uses AboutOne; review it in the compiled build.",
+      "Recola ReactJs/src/pages/aboutus.jsx uses Cta; review it in the compiled build.",
+      "Recola ReactJs/src/pages/aboutus.jsx uses Team; review it in the compiled build.",
+      "Recola ReactJs/src/pages/aboutus.jsx uses Footer; review it in the compiled build.",
+      "Recola ReactJs/src/pages/aboutus.jsx uses ScrollToTop; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-detail.jsx uses Navbar; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-detail.jsx contains interactive or computed values.",
+      "Recola ReactJs/src/pages/blog-detail.jsx uses Link; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-detail.jsx contains unsupported elements.",
+      "Recola ReactJs/src/pages/blog-detail.jsx uses BlogSidebars; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-detail.jsx uses Footer; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-detail.jsx uses ScrollToTop; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-sidebar.jsx has multiple render branches. Check them in the compiled build.",
+      "Recola ReactJs/src/pages/blog-sidebar.jsx uses Navbar; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-sidebar.jsx contains interactive or computed values.",
+      "Recola ReactJs/src/pages/blog-sidebar.jsx uses Link; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-sidebar.jsx contains unsupported elements.",
+      "Recola ReactJs/src/pages/blog-sidebar.jsx uses BlogSidebars; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-sidebar.jsx uses Footer; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blog-sidebar.jsx uses ScrollToTop; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blogs.jsx has multiple render branches. Check them in the compiled build.",
+      "Recola ReactJs/src/pages/blogs.jsx uses Navbar; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blogs.jsx contains interactive or computed values.",
+      "Recola ReactJs/src/pages/blogs.jsx uses Link; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blogs.jsx contains unsupported elements.",
+      "Recola ReactJs/src/pages/blogs.jsx uses Footer; review it in the compiled build.",
+      "Recola ReactJs/src/pages/blogs.jsx uses ScrollToTop; review it in the compiled build.",
+      "Recola ReactJs/src/pages/comingsoon.jsx contains interactive or computed values.",
+      "Recola ReactJs/src/pages/comingsoon.jsx uses Link; review it in the compiled build.",
+      "Recola ReactJs/src/pages/contactus.jsx uses Navbar; review it in the compiled build.",
+      "Recola ReactJs/src/pages/contactus.jsx contains interactive or computed values.",
+      "Recola ReactJs/src/pages/contactus.jsx uses Link; review it in the compiled build.",
+      "Recola ReactJs/src/pages/contactus.jsx contains unsupported elements.",
+      "Recola ReactJs/src/pages/contactus.jsx uses Contact; review it in the compiled build.",
+      "Recola ReactJs/src/pages/contactus.jsx uses Footer; review it in the compiled build.",
+      "Recola ReactJs/src/pages/contactus.jsx uses ScrollToTop; review it in the compiled build."
+    ],
+    "libraries": []
+  },
+  "workflowReview": [
+    {
+      "label": "Account access",
+      "task": "Map sign-in, roles and access checks to your identity provider.",
+      "pages": [
+        "login/index.html",
+        "signup/index.html"
+      ]
+    }
+  ],
+  "studioRelease": "b3a6dfe313c6df8f",
+  "profile": "General web app",
+  "modules": [
+    "pages",
+    "menu",
+    "seo",
+    "admin"
+  ],
+  "collections": {
+    "p2_r_form_1": {
+      "key": "r_form_1",
+      "label": "Form 1",
+      "fields": [
+        {
+          "key": "f_message",
+          "label": "message",
+          "type": "text"
+        },
+        {
+          "key": "f_name",
+          "label": "name",
+          "type": "text"
+        },
+        {
+          "key": "f_email",
+          "label": "email",
+          "type": "email"
+        }
+      ],
+      "tableIndex": -1,
+      "source": "Form",
+      "id": "p2_r_form_1",
+      "page": "blog-detail/index.html",
+      "publicPage": null
+    },
+    "p10_r_form_1": {
+      "key": "r_form_1",
+      "label": "Form 1",
+      "fields": [
+        {
+          "key": "f_email",
+          "label": "email",
+          "type": "email"
+        }
+      ],
+      "tableIndex": -1,
+      "source": "Form",
+      "id": "p10_r_form_1",
+      "page": "login/index.html",
+      "publicPage": null
+    },
+    "p11_r_maintenance": {
+      "key": "r_maintenance",
+      "label": "Maintenance",
+      "fields": [
+        {
+          "key": "f_email",
+          "label": "email",
+          "type": "email"
+        }
+      ],
+      "tableIndex": -1,
+      "source": "Form",
+      "id": "p11_r_maintenance",
+      "page": "maintenance/index.html",
+      "publicPage": null
+    },
+    "p15_r_form_1": {
+      "key": "r_form_1",
+      "label": "Form 1",
+      "fields": [
+        {
+          "key": "f_email",
+          "label": "email",
+          "type": "email"
+        }
+      ],
+      "tableIndex": -1,
+      "source": "Form",
+      "id": "p15_r_form_1",
+      "page": "reset-password/index.html",
+      "publicPage": null
+    },
+    "p16_r_form_1": {
+      "key": "r_form_1",
+      "label": "Form 1",
+      "fields": [
+        {
+          "key": "f_name",
+          "label": "name",
+          "type": "text"
+        },
+        {
+          "key": "f_email",
+          "label": "email",
+          "type": "email"
+        },
+        {
+          "key": "f_comments",
+          "label": "comments",
+          "type": "text"
+        }
+      ],
+      "tableIndex": -1,
+      "source": "Form",
+      "id": "p16_r_form_1",
+      "page": "service-detail/index.html",
+      "publicPage": null
+    },
+    "p18_r_form_1": {
+      "key": "r_form_1",
+      "label": "Form 1",
+      "fields": [
+        {
+          "key": "f_name",
+          "label": "name",
+          "type": "text"
+        },
+        {
+          "key": "f_email",
+          "label": "email",
+          "type": "email"
+        }
+      ],
+      "tableIndex": -1,
+      "source": "Form",
+      "id": "p18_r_form_1",
+      "page": "signup/index.html",
+      "publicPage": null
+    }
+  },
+  "reviewScripts": [],
+  "pages": [
+    {
+      "name": "index.html",
+      "slug": "home",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h4",
+          "value": "Our services will make  your product successful"
+        },
+        {
+          "id": "field-2",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-3",
+          "tag": "h4",
+          "value": "Our Portfolio"
+        },
+        {
+          "id": "field-4",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-5",
+          "tag": "h4",
+          "value": "Frequently Asked Questions"
+        },
+        {
+          "id": "field-6",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-7",
+          "tag": "h4",
+          "value": "Our Minds"
+        },
+        {
+          "id": "field-8",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-9",
+          "tag": "h4",
+          "value": "Blog Or News"
+        },
+        {
+          "id": "field-10",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "aboutus/index.html",
+      "slug": "aboutus-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "About Us"
+        },
+        {
+          "id": "field-2",
+          "tag": "h4",
+          "value": "Our Minds"
+        },
+        {
+          "id": "field-3",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        },
+        {
+          "tag": "section",
+          "name": "Block 3"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "blog-detail/index.html",
+      "slug": "blog-detail-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "p",
+          "value": "The most well-known dummy text is the 'Lorem Ipsum', which is said to have originated in the 16th century. Lorem Ipsum is composed in a pseudo-Latin language which more or less corresponds to 'proper' Latin. It contains a series of real Latin words. This ancient dummy text is also incomprehensible, but it imitates the rhythm of most European languages in Latin script. The advantage of its Latin origin and the relative meaninglessness of Lorum Ipsum is that the text does not attract attention to itself or distract the viewer's attention from the layout."
+        },
+        {
+          "id": "field-2",
+          "tag": "p",
+          "value": "Thus, Lorem Ipsum has only limited suitability as a visual filler for German texts. If the fill text is intended to illustrate the characteristics of different typefaces, it sometimes makes sense to select texts containing the various letters and symbols specific to the output language."
+        },
+        {
+          "id": "field-3",
+          "tag": "blockquote",
+          "value": "The man who comes back through the door in the wall will never be quite the same as the man who went out. - Recola Template"
+        },
+        {
+          "id": "field-4",
+          "tag": "p",
+          "value": "There is now an abundance of readable dummy texts. These are usually used when a text is required purely to fill a space. These alternatives to the classic Lorem Ipsum texts are often amusing and tell short, funny or nonsensical stories."
+        },
+        {
+          "id": "field-5",
+          "tag": "h5",
+          "value": "Comments :"
+        },
+        {
+          "id": "field-6",
+          "tag": "h6",
+          "value": "Lorenzo Peterson"
+        },
+        {
+          "id": "field-7",
+          "tag": "p",
+          "value": "\" There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour \""
+        },
+        {
+          "id": "field-8",
+          "tag": "h6",
+          "value": "Tammy Camacho"
+        },
+        {
+          "id": "field-9",
+          "tag": "p",
+          "value": "\" There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour \""
+        },
+        {
+          "id": "field-10",
+          "tag": "h6",
+          "value": "Tammy Camacho"
+        },
+        {
+          "id": "field-11",
+          "tag": "p",
+          "value": "\" There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour \""
+        },
+        {
+          "id": "field-12",
+          "tag": "h6",
+          "value": "Lorenzo Peterson"
+        },
+        {
+          "id": "field-13",
+          "tag": "p",
+          "value": "\" There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour \""
+        },
+        {
+          "id": "field-14",
+          "tag": "h5",
+          "value": "Leave A Comment :"
+        },
+        {
+          "id": "field-15",
+          "tag": "label",
+          "value": "Your Comment"
+        },
+        {
+          "id": "field-16",
+          "tag": "label",
+          "value": "Name *"
+        },
+        {
+          "id": "field-17",
+          "tag": "label",
+          "value": "Your Email *"
+        },
+        {
+          "id": "field-18",
+          "tag": "button",
+          "value": "Send Message"
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        },
+        {
+          "id": "image-1",
+          "src": "",
+          "alt": "img"
+        },
+        {
+          "id": "image-2",
+          "src": "",
+          "alt": "img"
+        },
+        {
+          "id": "image-3",
+          "src": "",
+          "alt": "img"
+        },
+        {
+          "id": "image-4",
+          "src": "",
+          "alt": "img"
+        }
+      ],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 1
+    },
+    {
+      "name": "blog-sidebar/index.html",
+      "slug": "blog-sidebar-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Latest Articles"
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "blogs/index.html",
+      "slug": "blogs-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Latest Articles"
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "comingsoon/index.html",
+      "slug": "comingsoon-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h2",
+          "value": "Comingsoon"
+        },
+        {
+          "id": "field-2",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-3",
+          "tag": "p",
+          "value": "Days"
+        },
+        {
+          "id": "field-4",
+          "tag": "p",
+          "value": "Hours"
+        },
+        {
+          "id": "field-5",
+          "tag": "p",
+          "value": "Mins"
+        },
+        {
+          "id": "field-6",
+          "tag": "p",
+          "value": "Secs"
+        },
+        {
+          "id": "field-7",
+          "tag": "p",
+          "value": "©  Recola. Design & Develop with  by Shreethemes."
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Comingsoon"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "contactus/index.html",
+      "slug": "contactus-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Contact Us"
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "error/index.html",
+      "slug": "error-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h3",
+          "value": "Page Not Found?"
+        },
+        {
+          "id": "field-2",
+          "tag": "p",
+          "value": "Whoops, this is embarassing.  Looks like the page you were looking for wasn't found."
+        },
+        {
+          "id": "field-3",
+          "tag": "p",
+          "value": "©  Recola. Design & Develop with  by Shreethemes."
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Page Not Found?"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "faqs/index.html",
+      "slug": "faqs-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "FAQs"
+        },
+        {
+          "id": "field-2",
+          "tag": "h4",
+          "value": "Buying Product"
+        },
+        {
+          "id": "field-3",
+          "tag": "h4",
+          "value": "General Questions"
+        },
+        {
+          "id": "field-4",
+          "tag": "h4",
+          "value": "Payments Questions"
+        },
+        {
+          "id": "field-5",
+          "tag": "h4",
+          "value": "Support Questions"
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "lock-screen/index.html",
+      "slug": "lock-screen-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h6",
+          "value": "Calvin Carlo"
+        },
+        {
+          "id": "field-2",
+          "tag": "label",
+          "value": "Password"
+        },
+        {
+          "id": "field-3",
+          "tag": "label",
+          "value": "Remember me"
+        },
+        {
+          "id": "field-4",
+          "tag": "button",
+          "value": "Sign in"
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        }
+      ],
+      "forms": 1
+    },
+    {
+      "name": "login/index.html",
+      "slug": "login-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h6",
+          "value": "Please sign in"
+        },
+        {
+          "id": "field-2",
+          "tag": "label",
+          "value": "Your Email"
+        },
+        {
+          "id": "field-3",
+          "tag": "label",
+          "value": "Password"
+        },
+        {
+          "id": "field-4",
+          "tag": "label",
+          "value": "Remember me"
+        },
+        {
+          "id": "field-5",
+          "tag": "button",
+          "value": "Sign in"
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        }
+      ],
+      "forms": 1
+    },
+    {
+      "name": "maintenance/index.html",
+      "slug": "maintenance-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h2",
+          "value": "Maintenance"
+        },
+        {
+          "id": "field-2",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-3",
+          "tag": "button",
+          "value": "Subscribe"
+        },
+        {
+          "id": "field-4",
+          "tag": "p",
+          "value": "©  Recola. Design & Develop with  by Shreethemes."
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Maintenance"
+        }
+      ],
+      "forms": 1
+    },
+    {
+      "name": "onepage/index.html",
+      "slug": "onepage-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h4",
+          "value": "Our services will make  your product successful"
+        },
+        {
+          "id": "field-2",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-3",
+          "tag": "h4",
+          "value": "Our Portfolio"
+        },
+        {
+          "id": "field-4",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-5",
+          "tag": "h4",
+          "value": "Frequently Asked Questions"
+        },
+        {
+          "id": "field-6",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-7",
+          "tag": "h4",
+          "value": "Our Minds"
+        },
+        {
+          "id": "field-8",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        },
+        {
+          "id": "field-9",
+          "tag": "h4",
+          "value": "Blog Or News"
+        },
+        {
+          "id": "field-10",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "about"
+        },
+        {
+          "tag": "section",
+          "name": "portfolio"
+        },
+        {
+          "tag": "section",
+          "name": "team"
+        },
+        {
+          "tag": "section",
+          "name": "blogs"
+        },
+        {
+          "tag": "section",
+          "name": "contactus"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "pricing/index.html",
+      "slug": "pricing-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Pricing Plans"
+        },
+        {
+          "id": "field-2",
+          "tag": "h4",
+          "value": "FAQs"
+        },
+        {
+          "id": "field-3",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "privacy/index.html",
+      "slug": "privacy-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Privacy Policy"
+        },
+        {
+          "id": "field-2",
+          "tag": "h5",
+          "value": "Overview :"
+        },
+        {
+          "id": "field-3",
+          "tag": "p",
+          "value": "It seems that only fragments of the original text remain in the Lorem Ipsum texts used today. One may speculate that over the course of time certain letters were added or deleted at various positions within the text."
+        },
+        {
+          "id": "field-4",
+          "tag": "p",
+          "value": "In the 1960s, the text suddenly became known beyond the professional circle of typesetters and layout designers when it was used for Letraset sheets (adhesive letters on transparent film, popular until the 1980s) Versions of the text were subsequently included in DTP programmes such as PageMaker etc."
+        },
+        {
+          "id": "field-5",
+          "tag": "p",
+          "value": "There is now an abundance of readable dummy texts. These are usually used when a text is required purely to fill a space. These alternatives to the classic Lorem Ipsum texts are often amusing and tell short, funny or nonsensical stories."
+        },
+        {
+          "id": "field-6",
+          "tag": "h5",
+          "value": "We use your information to :"
+        },
+        {
+          "id": "field-7",
+          "tag": "h5",
+          "value": "Information Provided Voluntarily :"
+        },
+        {
+          "id": "field-8",
+          "tag": "p",
+          "value": "In the 1960s, the text suddenly became known beyond the professional circle of typesetters and layout designers when it was used for Letraset sheets (adhesive letters on transparent film, popular until the 1980s) Versions of the text were subsequently included in DTP programmes such as PageMaker etc."
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "reset-password/index.html",
+      "slug": "reset-password-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h6",
+          "value": "Reset your password"
+        },
+        {
+          "id": "field-2",
+          "tag": "p",
+          "value": "Please enter your email address. You will receive a link to create a new password via email."
+        },
+        {
+          "id": "field-3",
+          "tag": "label",
+          "value": "Your Email"
+        },
+        {
+          "id": "field-4",
+          "tag": "button",
+          "value": "Send"
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        }
+      ],
+      "forms": 1
+    },
+    {
+      "name": "service-detail/index.html",
+      "slug": "service-detail-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Service Detail"
+        },
+        {
+          "id": "field-2",
+          "tag": "p",
+          "value": "The most well-known dummy text is the 'Lorem Ipsum', which is said to have originated in the 16th century."
+        },
+        {
+          "id": "field-3",
+          "tag": "h5",
+          "value": "Data Analysis:"
+        },
+        {
+          "id": "field-4",
+          "tag": "p",
+          "value": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English."
+        },
+        {
+          "id": "field-5",
+          "tag": "p",
+          "value": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text."
+        },
+        {
+          "id": "field-6",
+          "tag": "h5",
+          "value": "Benefits:"
+        },
+        {
+          "id": "field-7",
+          "tag": "h5",
+          "value": "FAQs:"
+        },
+        {
+          "id": "field-8",
+          "tag": "h5",
+          "value": "Get in touch !"
+        },
+        {
+          "id": "field-9",
+          "tag": "label",
+          "value": "Your Name *"
+        },
+        {
+          "id": "field-10",
+          "tag": "label",
+          "value": "Your Email *"
+        },
+        {
+          "id": "field-11",
+          "tag": "label",
+          "value": "Comments *"
+        },
+        {
+          "id": "field-12",
+          "tag": "button",
+          "value": "Send Message"
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 1
+    },
+    {
+      "name": "services/index.html",
+      "slug": "services-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Services / Features"
+        },
+        {
+          "id": "field-2",
+          "tag": "h4",
+          "value": "Our Minds"
+        },
+        {
+          "id": "field-3",
+          "tag": "p",
+          "value": "We're a full-service creative digital marketing agency, collaborating with brands all over the world."
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        },
+        {
+          "tag": "section",
+          "name": "Block 3"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "signup/index.html",
+      "slug": "signup-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h6",
+          "value": "Register your account"
+        },
+        {
+          "id": "field-2",
+          "tag": "label",
+          "value": "Your Name"
+        },
+        {
+          "id": "field-3",
+          "tag": "label",
+          "value": "Your Email"
+        },
+        {
+          "id": "field-4",
+          "tag": "label",
+          "value": "Password"
+        },
+        {
+          "id": "field-5",
+          "tag": "label",
+          "value": "I Accept Terms And Condition"
+        },
+        {
+          "id": "field-6",
+          "tag": "button",
+          "value": "Register"
+        }
+      ],
+      "images": [
+        {
+          "id": "image-0",
+          "src": "",
+          "alt": ""
+        }
+      ],
+      "menus": [],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        }
+      ],
+      "forms": 1
+    },
+    {
+      "name": "team/index.html",
+      "slug": "team-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Our Team Members"
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "terms/index.html",
+      "slug": "terms-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Terms & Conditions"
+        },
+        {
+          "id": "field-2",
+          "tag": "h5",
+          "value": "Introduction :"
+        },
+        {
+          "id": "field-3",
+          "tag": "p",
+          "value": "It seems that only fragments of the original text remain in the Lorem Ipsum texts used today. One may speculate that over the course of time certain letters were added or deleted at various positions within the text."
+        },
+        {
+          "id": "field-4",
+          "tag": "h5",
+          "value": "User Agreements :"
+        },
+        {
+          "id": "field-5",
+          "tag": "p",
+          "value": "The most well-known dummy text is the 'Lorem Ipsum', which is said to have originated in the 16th century. Lorem Ipsum is composed in a pseudo-Latin language which more or less corresponds to 'proper' Latin. It contains a series of real Latin words. This ancient dummy text is also incomprehensible, but it imitates the rhythm of most European languages in Latin script. The advantage of its Latin origin and the relative meaninglessness of Lorum Ipsum is that the text does not attract attention to itself or distract the viewer's attention from the layout."
+        },
+        {
+          "id": "field-6",
+          "tag": "p",
+          "value": "There is now an abundance of readable dummy texts. These are usually used when a text is required purely to fill a space. These alternatives to the classic Lorem Ipsum texts are often amusing and tell short, funny or nonsensical stories."
+        },
+        {
+          "id": "field-7",
+          "tag": "p",
+          "value": "It seems that only fragments of the original text remain in the Lorem Ipsum texts used today. One may speculate that over the course of time certain letters were added or deleted at various positions within the text."
+        },
+        {
+          "id": "field-8",
+          "tag": "h5",
+          "value": "Restrictions :"
+        },
+        {
+          "id": "field-9",
+          "tag": "p",
+          "value": "You are specifically restricted from all of the following :"
+        },
+        {
+          "id": "field-10",
+          "tag": "h5",
+          "value": "Users Question & Answer :"
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    },
+    {
+      "name": "testimonial/index.html",
+      "slug": "testimonial-index",
+      "fields": [
+        {
+          "id": "field-1",
+          "tag": "h5",
+          "value": "Testimonial"
+        }
+      ],
+      "images": [],
+      "menus": [
+        {
+          "name": "breadcrumb",
+          "links": []
+        }
+      ],
+      "blocks": [
+        {
+          "tag": "section",
+          "name": "Block 1"
+        },
+        {
+          "tag": "section",
+          "name": "Block 2"
+        }
+      ],
+      "forms": 0
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme) prefix(fui);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(fui) source(none);
+@source "../views/components/forge";
+@source "../views/livewire";
